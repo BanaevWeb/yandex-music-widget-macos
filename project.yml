@@ -1,0 +1,60 @@
+name: YandexMusicWidget
+options:
+  bundleIdPrefix: local.ymusicwidget
+  deploymentTarget:
+    macOS: "14.0"
+settings:
+  base:
+    CODE_SIGN_IDENTITY: "-"
+    CODE_SIGNING_REQUIRED: "YES"
+    CODE_SIGNING_ALLOWED: "YES"
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "0.2.0"
+    CURRENT_PROJECT_VERSION: "3"
+    ENABLE_HARDENED_RUNTIME: "YES"
+targets:
+  YandexMusicWidgetHost:
+    type: application
+    platform: macOS
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: local.ymusicwidget.host
+        PRODUCT_NAME: Yandex Music Widget
+    sources:
+      - Host
+      - Shared
+      - path: Browser/player.js
+        buildPhase: resources
+    info:
+      path: Host/Info.plist
+      properties:
+        CFBundleName: Yandex Music Widget
+        CFBundleDisplayName: Yandex Music Widget
+        LSUIElement: true
+        CFBundleURLTypes:
+          - CFBundleURLName: local.ymusicwidget.host.play
+            CFBundleURLSchemes: [yandexmusicwidget]
+        NSHighResolutionCapable: true
+    dependencies:
+      - target: YandexMusicWidgetExtension
+        embed: true
+  YandexMusicWidgetExtension:
+    type: app-extension
+    platform: macOS
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: local.ymusicwidget.host.widget
+    sources: [Widget, Shared]
+    info:
+      path: Widget/Info.plist
+      properties:
+        CFBundleDisplayName: Яндекс Музыка
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    entitlements:
+      path: Widget/Widget.entitlements
+      properties:
+        com.apple.security.app-sandbox: true
+        com.apple.security.network.client: true

@@ -1,0 +1,466 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		07C3FD78CEA985C42D16D4D1 /* Log.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9550350BF8AADF856FC264C /* Log.swift */; };
+		0959FB13A1299C9455F6398B /* Bridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EB68B451E5B726C5502DACF /* Bridge.swift */; };
+		29660968C44CA226A32AC53E /* HTTPServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E4BBEE49A4CBC5D4B175920 /* HTTPServer.swift */; };
+		2B6D014DEC429B3CE9FBC652 /* YandexMusicWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 5A19B22ED34E32706F239C9B /* YandexMusicWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		561BBBBF6BA8D6556BB819BB /* player.js in Resources */ = {isa = PBXBuildFile; fileRef = 54258EA4BE8C9C4F151BDE8D /* player.js */; };
+		5B32C967FD44C32748CA9F30 /* MusicWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1196D617D307F74C4B6BF2F4 /* MusicWidget.swift */; };
+		7B6CC18DBB3B283AE8D55A08 /* ArtworkStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E207CEFD796EC56D7D2AD87 /* ArtworkStore.swift */; };
+		BA6EC9FD0F620543A3876627 /* NowPlaying.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7AB693A6B05843B43DF2113 /* NowPlaying.swift */; };
+		E2EC065544715D83A24A37D3 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A6A3C96F14ABE8A3B45969F /* main.swift */; };
+		F9FA87E1C620990BC14DD68A /* NowPlaying.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7AB693A6B05843B43DF2113 /* NowPlaying.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		35BC45C22B95D874C0AB9F0A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6FC9861726731503016FD039 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DF5A78F64C92732150A10D9E;
+			remoteInfo = YandexMusicWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		43DD4DD0B9DA2A99B6E92EB3 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				2B6D014DEC429B3CE9FBC652 /* YandexMusicWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		1196D617D307F74C4B6BF2F4 /* MusicWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicWidget.swift; sourceTree = "<group>"; };
+		1E4BBEE49A4CBC5D4B175920 /* HTTPServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HTTPServer.swift; sourceTree = "<group>"; };
+		54258EA4BE8C9C4F151BDE8D /* player.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = player.js; sourceTree = "<group>"; };
+		5A19B22ED34E32706F239C9B /* YandexMusicWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = YandexMusicWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		6A6A3C96F14ABE8A3B45969F /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		701A32F3C549FB8C4D40713F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		724CD25317D883F18C648458 /* Widget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Widget.entitlements; sourceTree = "<group>"; };
+		75B008580C6649120A3840ED /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		8EB68B451E5B726C5502DACF /* Bridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Bridge.swift; sourceTree = "<group>"; };
+		9E207CEFD796EC56D7D2AD87 /* ArtworkStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArtworkStore.swift; sourceTree = "<group>"; };
+		B04E41AD6B1BD41A41F87A6C /* YandexMusicWidgetHost.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = YandexMusicWidgetHost.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B9550350BF8AADF856FC264C /* Log.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Log.swift; sourceTree = "<group>"; };
+		F7AB693A6B05843B43DF2113 /* NowPlaying.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NowPlaying.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		51AACE16E6E675D0D27B65F5 /* Host */ = {
+			isa = PBXGroup;
+			children = (
+				9E207CEFD796EC56D7D2AD87 /* ArtworkStore.swift */,
+				8EB68B451E5B726C5502DACF /* Bridge.swift */,
+				1E4BBEE49A4CBC5D4B175920 /* HTTPServer.swift */,
+				75B008580C6649120A3840ED /* Info.plist */,
+				B9550350BF8AADF856FC264C /* Log.swift */,
+				6A6A3C96F14ABE8A3B45969F /* main.swift */,
+			);
+			path = Host;
+			sourceTree = "<group>";
+		};
+		9397BC5CE8487625A440A1EB /* Browser */ = {
+			isa = PBXGroup;
+			children = (
+				54258EA4BE8C9C4F151BDE8D /* player.js */,
+			);
+			path = Browser;
+			sourceTree = "<group>";
+		};
+		B4C7B1496769DA4344B9BC29 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				F7AB693A6B05843B43DF2113 /* NowPlaying.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		BC5FB2DEF3B604BB9F67117E = {
+			isa = PBXGroup;
+			children = (
+				9397BC5CE8487625A440A1EB /* Browser */,
+				51AACE16E6E675D0D27B65F5 /* Host */,
+				B4C7B1496769DA4344B9BC29 /* Shared */,
+				EF9A3DE0F1A808D8EFECC7A3 /* Widget */,
+				C8714B481F88EBCC6C3709FB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C8714B481F88EBCC6C3709FB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5A19B22ED34E32706F239C9B /* YandexMusicWidgetExtension.appex */,
+				B04E41AD6B1BD41A41F87A6C /* YandexMusicWidgetHost.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		EF9A3DE0F1A808D8EFECC7A3 /* Widget */ = {
+			isa = PBXGroup;
+			children = (
+				701A32F3C549FB8C4D40713F /* Info.plist */,
+				1196D617D307F74C4B6BF2F4 /* MusicWidget.swift */,
+				724CD25317D883F18C648458 /* Widget.entitlements */,
+			);
+			path = Widget;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DF5A78F64C92732150A10D9E /* YandexMusicWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F9EB6D7E07DFA6D362106378 /* Build configuration list for PBXNativeTarget "YandexMusicWidgetExtension" */;
+			buildPhases = (
+				0C2EE6D08FB51388C3648887 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = YandexMusicWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = YandexMusicWidgetExtension;
+			productReference = 5A19B22ED34E32706F239C9B /* YandexMusicWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		F713932344E28B771628E9AA /* YandexMusicWidgetHost */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D1E01B75ED37AD9CAE3848FA /* Build configuration list for PBXNativeTarget "YandexMusicWidgetHost" */;
+			buildPhases = (
+				E72CD2F8024F64EFF21CEE25 /* Sources */,
+				CED049CA2F2BCF94F2406155 /* Resources */,
+				43DD4DD0B9DA2A99B6E92EB3 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				20D7DE2D8CEA6A450C6B5CC3 /* PBXTargetDependency */,
+			);
+			name = YandexMusicWidgetHost;
+			packageProductDependencies = (
+			);
+			productName = YandexMusicWidgetHost;
+			productReference = B04E41AD6B1BD41A41F87A6C /* YandexMusicWidgetHost.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6FC9861726731503016FD039 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 69CAE0028E072744917DF6E3 /* Build configuration list for PBXProject "YandexMusicWidget" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = BC5FB2DEF3B604BB9F67117E;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = C8714B481F88EBCC6C3709FB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F713932344E28B771628E9AA /* YandexMusicWidgetHost */,
+				DF5A78F64C92732150A10D9E /* YandexMusicWidgetExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CED049CA2F2BCF94F2406155 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				561BBBBF6BA8D6556BB819BB /* player.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0C2EE6D08FB51388C3648887 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5B32C967FD44C32748CA9F30 /* MusicWidget.swift in Sources */,
+				F9FA87E1C620990BC14DD68A /* NowPlaying.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E72CD2F8024F64EFF21CEE25 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7B6CC18DBB3B283AE8D55A08 /* ArtworkStore.swift in Sources */,
+				0959FB13A1299C9455F6398B /* Bridge.swift in Sources */,
+				29660968C44CA226A32AC53E /* HTTPServer.swift in Sources */,
+				07C3FD78CEA985C42D16D4D1 /* Log.swift in Sources */,
+				BA6EC9FD0F620543A3876627 /* NowPlaying.swift in Sources */,
+				E2EC065544715D83A24A37D3 /* main.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		20D7DE2D8CEA6A450C6B5CC3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DF5A78F64C92732150A10D9E /* YandexMusicWidgetExtension */;
+			targetProxy = 35BC45C22B95D874C0AB9F0A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		38BC6004B0639265DD84F1CE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGNING_REQUIRED = YES;
+				CODE_SIGN_IDENTITY = "-";
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 3;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.2.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		647843D956F70C0D699BABE9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Widget/Widget.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Widget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.ymusicwidget.host.widget;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		6E6E6614692E5E57F009FB26 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Host/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.ymusicwidget.host;
+				PRODUCT_NAME = "Yandex Music Widget";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		D6018E8A4D3299C49D540E26 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Host/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.ymusicwidget.host;
+				PRODUCT_NAME = "Yandex Music Widget";
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		DB62D184EACAD7056AED8590 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGNING_REQUIRED = YES;
+				CODE_SIGN_IDENTITY = "-";
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 3;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.2.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		F02E1AD50A3B244CE748826C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Widget/Widget.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Widget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.ymusicwidget.host.widget;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		69CAE0028E072744917DF6E3 /* Build configuration list for PBXProject "YandexMusicWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				38BC6004B0639265DD84F1CE /* Debug */,
+				DB62D184EACAD7056AED8590 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D1E01B75ED37AD9CAE3848FA /* Build configuration list for PBXNativeTarget "YandexMusicWidgetHost" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D6018E8A4D3299C49D540E26 /* Debug */,
+				6E6E6614692E5E57F009FB26 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F9EB6D7E07DFA6D362106378 /* Build configuration list for PBXNativeTarget "YandexMusicWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				647843D956F70C0D699BABE9 /* Debug */,
+				F02E1AD50A3B244CE748826C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6FC9861726731503016FD039 /* Project object */;
+}

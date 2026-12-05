@@ -1,0 +1,24 @@
+# Сборка и локальные файлы
+.build/
+build/
+DerivedData/
+*.app/
+*.dmg
+*.zip
+.DS_Store
+__MACOSX/
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+
+# Локальные настройки, сессии и ключи
+.env
+.env.*
+*.local.xcconfig
+*.mobileprovision
+*.p12
+*.pfx
+*.pem
+*.key
+*.log
