@@ -4,6 +4,12 @@
 
 Музыку воспроизводит встроенный веб-плеер фонового приложения. Safari, Chrome и отдельное приложение Яндекс Музыки не нужны. При обычном управлении окно плеера не открывается; если Яндекс запросит вход, приложение покажет отдельное окно Яндекс ID.
 
+## Как выглядит виджет
+
+![Маленький и средний виджеты Яндекс Музыки на macOS](docs/images/widget-preview.jpg)
+
+Превью интерфейса SwiftUI с демонстрационным треком. [Маленький размер](docs/images/widget-small.jpg) · [Средний размер](docs/images/widget-medium.jpg).
+
 ## Требования
 
 - macOS 14 Sonoma или новее.
@@ -29,7 +35,7 @@
 2. Клонируйте репозиторий и соберите приложение:
 
 ```bash
-git clone https://github.com/Bdy1402/yandex-music-widget-macos.git
+git clone https://github.com/BanaevWeb/yandex-music-widget-macos.git
 cd yandex-music-widget-macos
 bash build.sh
 ```
